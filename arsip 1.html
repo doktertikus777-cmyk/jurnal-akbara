@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arsip Artikel - Jurnal Pengabdian Masyarakat</title>
+    <link rel="stylesheet" href="style 1.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                 <!-- Logo Kampus -->
+                <div class="section">
+                    <img src="akbara logo.png" alt="Logo Universitas AKBARA" 
+                         style="height: 70px; width: auto; margin-right: 20px;">
+                </div>
+                <div class="journal-info">
+                    <h1>Jurnal Pengabdian Masyarakat Akbara</h1>
+                    <p>Media Publikasi Hasil Pengabdian kepada Masyarakat</p>
+                    <p style="font-size: 0.9rem; margin-top: 5px; opacity: 0.9;">
+                        Diterbitkan oleh Politeknik Akbara Surakarta
+                    </p>
+                </div>
+                <div class="journal-meta">
+                    <div class="issn">e-ISSN: 1234-5678</div>
+                     <div style="margin-top: 5px; font-size: 0.8rem; opacity: 0.8;">
+                        Terakreditasi SINTA
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="index 1.html">Beranda</a></li>
+                <li><a href="tentang 1.html">Tentang Jurnal</a></li>
+                <li><a href="tim editorial 1.html">Tim Editorial</a></li>
+                <li><a href="panduan penulis 1.html">Panduan Penulis</a></li>
+                <li><a href="arsip 1.html">Arsip</a></li>
+                <li><a href="submit artikel 1.html">Submit Artikel</a></li>
+               <li><a href="kontak 1.html">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Archives Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Arsip Artikel</h2>
+            
+            <!-- Search and Filter (Static Example) -->
+            <div style="background: white; padding: 30px; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); margin-bottom: 40px;">
+                <form method="GET" action="archives.html">
+                    <div style="display: grid; grid-template-columns: 2fr 1fr 1fr auto; gap: 15px; align-items: end;">
+                        <div class="form-group">
+                            <label class="form-label">Pencarian</label>
+                            <input type="text" class="form-control" name="search" placeholder="Cari judul, penulis, atau kata kunci...">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Tahun</label>
+                            <select class="form-control" name="year">
+                                <option value="">Semua Tahun</option>
+                                <option value="2024">2024</option>
+                                <option value="2023">2023</option>
+                                <option value="2022">2022</option>
+                                <option value="2021">2021</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label">Volume</label>
+                            <select class="form-control" name="volume">
+                                <option value="">Semua Volume</option>
+                                <option value="4">Vol. 4</option>
+                                <option value="3">Vol. 3</option>
+                                <option value="2">Vol. 2</option>
+                                <option value="1">Vol. 1</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary" style="height: 42px; background: #007bff; color: white; border: none; padding: 8px 16px; border-radius: 4px; cursor: pointer;">Cari</button>
+                            <a href="archives.html" class="btn" style="height: 42px; background: #6c757d; color: white; display: inline-block; padding: 8px 16px; text-decoration: none; border-radius: 4px; margin-top: 8px;">Reset</a>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Results Count -->
+            <div style="margin-bottom: 20px; color: #666;">
+                Menampilkan 6 artikel
+            </div>
+
+            <!-- Articles List -->
+            <div class="articles-grid">
+                <!-- Artikel 1 -->
+                <div class="article-card">
+                    <div class="article-content">
+                        <h3 class="article-title">Pemberdayaan Masyarakat Melalui Pelatihan Digital</h3>
+                        <div class="article-meta">
+                            <span>Vol. 4 No. 2 (2024)</span>
+                            <span>Hal. 45-58</span>
+                        </div>
+                        <div class="article-authors">Ahmad Fauzi, Siti Nurhaliza</div>
+                        <p class="abstract-preview">Penelitian ini bertujuan untuk meningkatkan literasi digital di kalangan masyarakat pedesaan melalui pelatihan berbasis komunitas...</p>
+                        <div style="margin-bottom: 15px;">
+                            <strong>Kata Kunci:</strong> 
+                            <span style="color: #666;">literasi digital, pelatihan, masyarakat pedesaan</span>
+                        </div>
+                        <div class="article-actions">
+                            <a href="article-detail.html?id=1" class="btn btn-primary" style="text-decoration: none; padding: 8px 16px; background: #007bff; color: white; border-radius: 4px; display: inline-block;">Baca Selengkapnya</a>
+                            <a href="assets/pdfs/article1.pdf" class="btn btn-danger" target="_blank" style="text-decoration: none; padding: 8px 16px; background: #dc3545; color: white; border-radius: 4px; display: inline-block;">Download PDF</a>
+                        </div>
+                        <div style="margin-top: 15px; font-size: 0.8rem; color: #666; display: flex; justify-content: space-between;">
+                            <span>📊 128 dilihat</span>
+                            <span>📥 45 download</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Artikel 2 -->
+                <div class="article-card">
+                    <div class="article-content">
+                        <h3 class="article-title">Pengolahan Sampah Organik Menjadi Kompos di Perkotaan</h3>
+                        <div class="article-meta">
+                            <span>Vol. 4 No. 2 (2024)</span>
+                            <span>Hal. 29-42</span>
+                        </div>
+                        <div class="article-authors">Rina Wijaya, Budi Santoso</div>
+                        <p class="abstract-preview">Program pengabdian ini mengedukasi masyarakat perkotaan tentang pengelolaan sampah organik dan pemanfaatannya sebagai kompos...</p>
+                        <div style="margin-bottom: 15px;">
+                            <strong>Kata Kunci:</strong> 
+                            <span style="color: #666;">sampah organik, kompos, pengabdian masyarakat</span>
+                        </div>
+                        <div class="article-actions">
+                            <a href="article-detail.html?id=2" class="btn btn-primary" style="text-decoration: none; padding: 8px 16px; background: #007bff; color: white; border-radius: 4px; display: inline-block;">Baca Selengkapnya</a>
+                            <a href="assets/pdfs/article2.pdf" class="btn btn-danger" target="_blank" style="text-decoration: none; padding: 8px 16px; background: #dc3545; color: white; border-radius: 4px; display: inline-block;">Download PDF</a>
+                        </div>
+                        <div style="margin-top: 15px; font-size: 0.8rem; color: #666; display: flex; justify-content: space-between;">
+                            <span>📊 97 dilihat</span>
+                            <span>📥 38 download</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Artikel 3 -->
+                <div class="article-card">
+                    <div class="article-content">
+                        <h3 class="article-title">Pelatihan Kewirausahaan bagi Ibu Rumah Tangga</h3>
+                        <div class="article-meta">
+                            <span>Vol. 4 No. 1 (2024)</span>
+                            <span>Hal. 12-25</span>
+                        </div>
+                        <div class="article-authors">Dewi Lestari, Muhammad Rizal</div>
+                        <p class="abstract-preview">Kegiatan ini memberikan pelatihan dasar kewirausahaan dan manajemen usaha mikro untuk meningkatkan kemandirian ekonomi...</p>
+                        <div style="margin-bottom: 15px;">
+                            <strong>Kata Kunci:</strong> 
+                            <span style="color: #666;">kewirausahaan, ibu rumah tangga, usaha mikro</span>
+                        </div>
+                        <div class="article-actions">
+                            <a href="article-detail.html?id=3" class="btn btn-primary" style="text-decoration: none; padding: 8px 16px; background: #007bff; color: white; border-radius: 4px; display: inline-block;">Baca Selengkapnya</a>
+                            <a href="assets/pdfs/article3.pdf" class="btn btn-danger" target="_blank" style="text-decoration: none; padding: 8px 16px; background: #dc3545; color: white; border-radius: 4px; display: inline-block;">Download PDF</a>
+                        </div>
+                        <div style="margin-top: 15px; font-size: 0.8rem; color: #666; display: flex; justify-content: space-between;">
+                            <span>📊 112 dilihat</span>
+                            <span>📥 51 download</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Artikel 4 -->
+                <div class="article-card">
+                    <div class="article-content">
+                        <h3 class="article-title">Pemanfaatan Teknologi Tepat Guna untuk Petani</h3>
+                        <div class="article-meta">
+                            <span>Vol. 3 No. 4 (2023)</span>
+                            <span>Hal. 60-73</span>
+                        </div>
+                        <div class="article-authors">Hendra Gunawan, Lina Marlina</div>
+                        <p class="abstract-preview">Pengenalan alat pertanian sederhana berbasis teknologi tepat guna untuk meningkatkan hasil panen dan efisiensi kerja...</p>
+                        <div style="margin-bottom: 15px;">
+                            <strong>Kata Kunci:</strong> 
+                            <span style="color: #666;">teknologi tepat guna, pertanian, petani</span>
+                        </div>
+                        <div class="article-actions">
+                            <a href="article-detail.html?id=4" class="btn btn-primary" style="text-decoration: none; padding: 8px 16px; background: #007bff; color: white; border-radius: 4px; display: inline-block;">Baca Selengkapnya</a>
+                            <a href="assets/pdfs/article4.pdf" class="btn btn-danger" target="_blank" style="text-decoration: none; padding: 8px 16px; background: #dc3545; color: white; border-radius: 4px; display: inline-block;">Download PDF</a>
+                        </div>
+                        <div style="margin-top: 15px; font-size: 0.8rem; color: #666; display: flex; justify-content: space-between;">
+                            <span>📊 145 dilihat</span>
+                            <span>📥 67 download</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Artikel 5 -->
+                <div class="article-card">
+                    <div class="article-content">
+                        <h3 class="article-title">Edukasi Kesehatan untuk Lansia di Wilayah Pesisir</h3>
+                        <div class="article-meta">
+                            <span>Vol. 3 No. 3 (2023)</span>
+                            <span>Hal. 88-101</span>
+                        </div>
+                        <div class="article-authors">Dr. Santi Wulandari, Tim Pengabdian FKUI</div>
+                        <p class="abstract-preview">Program ini berfokus pada peningkatan kesadaran kesehatan lansia melalui penyuluhan rutin dan pemeriksaan gratis...</p>
+                        <div style="margin-bottom: 15px;">
+                            <strong>Kata Kunci:</strong> 
+                            <span style="color: #666;">lansia, kesehatan, wilayah pesisir</span>
+                        </div>
+                        <div class="article-actions">
+                            <a href="article-detail.html?id=5" class="btn btn-primary" style="text-decoration: none; padding: 8px 16px; background: #007bff; color: white; border-radius: 4px; display: inline-block;">Baca Selengkapnya</a>
+                            <a href="assets/pdfs/article5.pdf" class="btn btn-danger" target="_blank" style="text-decoration: none; padding: 8px 16px; background: #dc3545; color: white; border-radius: 4px; display: inline-block;">Download PDF</a>
+                        </div>
+                        <div style="margin-top: 15px; font-size: 0.8rem; color: #666; display: flex; justify-content: space-between;">
+                            <span>📊 109 dilihat</span>
+                            <span>📥 42 download</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Artikel 6 -->
+                <div class="article-card">
+                    <div class="article-content">
+                        <h3 class="article-title">Pengembangan Ekowisata Berbasis Masyarakat Lokal</h3>
+                        <div class="article-meta">
+                            <span>Vol. 3 No. 3 (2023)</span>
+                            <span>Hal. 112-125</span>
+                        </div>
+                        <div class="article-authors">Andi Pratama, Rina Susanti</div>
+                        <p class="abstract-preview">Pengabdian ini bertujuan untuk mengembangkan potensi ekowisata dengan melibatkan masyarakat lokal sebagai pelaku utama...</p>
+                        <div style="margin-bottom: 15px;">
+                            <strong>Kata Kunci:</strong> 
+                            <span style="color: #666;">ekowisata, masyarakat lokal, pengabdian</span>
+                        </div>
+                        <div class="article-actions">
+                            <a href="article-detail.html?id=6" class="btn btn-primary" style="text-decoration: none; padding: 8px 16px; background: #007bff; color: white; border-radius: 4px; display: inline-block;">Baca Selengkapnya</a>
+                            <a href="assets/pdfs/article6.pdf" class="btn btn-danger" target="_blank" style="text-decoration: none; padding: 8px 16px; background: #dc3545; color: white; border-radius: 4px; display: inline-block;">Download PDF</a>
+                        </div>
+                        <div style="margin-top: 15px; font-size: 0.8rem; color: #666; display: flex; justify-content: space-between;">
+                            <span>📊 88 dilihat</span>
+                            <span>📥 33 download</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Volume Navigation -->
+            <div style="margin-top: 50px; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+                <h3 style="color: #007bff; margin-bottom: 20px; text-align: center;">Navigasi Volume</h3>
+                <div style="display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;">
+                    <a href="archives.html?volume=1" class="btn" style="text-decoration: none; padding: 8px 16px; background: #007bff; color: white; border-radius: 4px;">Volume 1</a>
+                    <a href="archives.html?volume=2" class="btn" style="text-decoration: none; padding: 8px 16px; background: #007bff; color: white; border-radius: 4px;">Volume 2</a>
+                    <a href="archives.html?volume=3" class="btn" style="text-decoration: none; padding: 8px 16px; background: #dc3545; color: white; border-radius: 4px;">Volume 3</a>
+                    <a href="archives.html?volume=4" class="btn" style="text-decoration: none; padding: 8px 16px; background: #007bff; color: white; border-radius: 4px;">Volume 4</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kontak</h3>
+                    <p>Email: jurnal@pengabmas.com</p>
+                    <p>Phone: (021) 1234-5678</p>
+                    <p>Alamat: Jl. Pendidikan No. 123, Jakarta</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Tautan Cepat</h3>
+                    <ul class="footer-links">
+                        <li><a href="index 1.html"class="active">Beranda</a></li>
+                        <li><a href="tentang jurnal 1.html"class="active">Tentang</a></li>
+                        <li><a href="arsip 1.html"class="active">Arsip</a></li>
+                        <li><a href="kontak 1.html"class="active">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Panduan</h3>
+                    <ul class="footer-links">
+                        <li><a href="panduan penulis 1.html">Panduan Penulis</a></li>
+                        <li><a href="#">Etika Publikasi</a></li>
+                        <li><a href="#">Kebijakan Plagiarisme</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Jurnal Pengabdian Masyarakat. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

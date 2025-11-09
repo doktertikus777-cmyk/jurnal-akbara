@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Jurnal Pengabdian Masyarakat</title>
+    <link rel="stylesheet" href="style 1.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-top">
+                 <!-- Logo Kampus -->
+                <div class="section">
+                    <img src="akbara logo.png" alt="Logo Universitas AKBARA" 
+                         style="height: 70px; width: auto; margin-right: 20px;">
+                </div>
+                <div class="journal-info">
+                    <h1>Jurnal Pengabdian Masyarakat Akbara</h1>
+                    <p>Media Publikasi Hasil Pengabdian kepada Masyarakat</p>
+                    <p style="font-size: 0.9rem; margin-top: 5px; opacity: 0.9;">
+                        Diterbitkan oleh Politeknik Akbara Surakarta
+                    </p>
+                </div>
+                <div class="journal-meta">
+                    <div class="issn">e-ISSN: 1234-5678</div>
+                     <div style="margin-top: 5px; font-size: 0.8rem; opacity: 0.8;">
+                        Terakreditasi SINTA
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="index 1.html">Beranda</a></li>
+                <li><a href="tentang jurnal 1.html">Tentang Jurnal</a></li>
+                <li><a href="tim editorial 1.html">Tim Editorial</a></li>
+                <li><a href="panduan penulis 1.html">Panduan Penulis</a></li>
+                <li><a href="arsip 1.html">Arsip</a></li>
+                <li><a href="submit artikel 1.html">Submit Artikel</a></li>
+                <li><a href="kontak 1.html">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Hubungi Kami</h2>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; max-width: 1000px; margin: 0 auto;">
+                <!-- Contact Form -->
+                <div style="background: white; padding: 40px; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+                    <h3 style="color: #007bff; margin-bottom: 25px;">Kirim Pesan</h3>
+                    
+                    <!-- Pesan sukses/error dihapus karena tidak ada logika PHP -->
+                    <form method="POST" disabled>
+                        <div class="form-group" style="margin-bottom: 20px;">
+                            <label class="form-label" for="name" style="display: block; margin-bottom: 5px; font-weight: bold;">Nama Lengkap *</label>
+                            <input type="text" class="form-control" id="name" name="name" required
+                                   style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: 20px;">
+                            <label class="form-label" for="email" style="display: block; margin-bottom: 5px; font-weight: bold;">Email *</label>
+                            <input type="email" class="form-control" id="email" name="email" required
+                                   style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: 20px;">
+                            <label class="form-label" for="subject" style="display: block; margin-bottom: 5px; font-weight: bold;">Subjek *</label>
+                            <select class="form-control" id="subject" name="subject" required
+                                    style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
+                                <option value="">Pilih Subjek</option>
+                                <option value="Informasi Umum">Informasi Umum</option>
+                                <option value="Submit Artikel">Submit Artikel</option>
+                                <option value="Status Artikel">Status Artikel</option>
+                                <option value="Partnership">Partnership</option>
+                                <option value="Lainnya">Lainnya</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: 20px;">
+                            <label class="form-label" for="message" style="display: block; margin-bottom: 5px; font-weight: bold;">Pesan *</label>
+                            <textarea class="form-control" id="message" name="message" rows="6" required
+                                      placeholder="Tulis pesan Anda di sini..."
+                                      style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; height: 120px;"></textarea>
+                        </div>
+
+                        <button type="submit" class="cta-button"
+                                style="width: 100%; padding: 14px; background: #007bff; color: white; border: none; border-radius: 5px; font-size: 1.1rem; cursor: not-allowed;"
+                                disabled>
+                            Kirim Pesan
+                        </button>
+                        <p style="text-align: center; margin-top: 10px; font-size: 0.85rem; color: #888;">
+                            ⚠️ Form ini hanya untuk tampilan. Tidak tersedia fungsi kirim pada versi HTML statis.
+                        </p>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div>
+                    <div style="background: white; padding: 40px; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); margin-bottom: 30px;">
+                        <h3 style="color: #007bff; margin-bottom: 25px;">Informasi Kontak</h3>
+                        
+                        <div style="margin-bottom: 25px;">
+                            <h4 style="color: #dc3545; margin-bottom: 10px;">📍 Alamat</h4>
+                            <p>Gedung Lembaga Penelitian dan Pengabdian Masyarakat<br>
+                            Jl. Pendidikan No. 123<br>
+                            Jakarta 12550, Indonesia</p>
+                        </div>
+
+                        <div style="margin-bottom: 25px;">
+                            <h4 style="color: #dc3545; margin-bottom: 10px;">📞 Telepon</h4>
+                            <p>(021) 1234-5678<br>
+                            (021) 8765-4321</p>
+                        </div>
+
+                        <div style="margin-bottom: 25px;">
+                            <h4 style="color: #dc3545; margin-bottom: 10px;">✉️ Email</h4>
+                            <p>jurnal@pengabmas.com (Umum)<br>
+                            submit@pengabmas.com (Submit Artikel)<br>
+                            review@pengabmas.com (Reviewer)</p>
+                        </div>
+
+                        <div>
+                            <h4 style="color: #dc3545; margin-bottom: 10px;">🕒 Jam Operasional</h4>
+                            <p>Senin - Jumat: 08.00 - 16.00 WIB<br>
+                            Sabtu: 08.00 - 12.00 WIB<br>
+                            Minggu: Tutup</p>
+                        </div>
+                    </div>
+
+                    <!-- Map Placeholder -->
+                    <div style="background: white; padding: 30px; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); text-align: center;">
+                        <h4 style="color: #007bff; margin-bottom: 15px;">Lokasi Kami</h4>
+                        <div style="background: #f5f5f5; height: 200px; border-radius: 5px; display: flex; align-items: center; justify-content: center; color: #666; font-style: italic;">
+                            [Peta Lokasi Akan Ditampilkan Di Sini]
+                        </div>
+                        <p style="margin-top: 15px; font-size: 0.9rem; color: #666;">
+                            Gunakan Google Maps untuk panduan arah ke lokasi kami
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div style="max-width: 1000px; margin: 60px auto 0;">
+                <h3 class="section-title">Pertanyaan Umum</h3>
+                <div style="background: white; padding: 40px; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
+                    <div style="display: grid; gap: 20px;">
+                        <div>
+                            <h4 style="color: #007bff; margin-bottom: 10px;">Berapa lama proses review artikel?</h4>
+                            <p>Proses review biasanya membutuhkan waktu 2–4 minggu, tergantung kompleksitas artikel dan ketersediaan reviewer.</p>
+                        </div>
+                        
+                        <div>
+                            <h4 style="color: #007bff; margin-bottom: 10px;">Apakah jurnal ini berbayar?</h4>
+                            <p>Jurnal ini tidak memungut biaya apapun untuk submit dan publikasi artikel (free of charge).</p>
+                        </div>
+                        
+                        <div>
+                            <h4 style="color: #007bff; margin-bottom: 10px;">Bagaimana cara mengecek status artikel?</h4>
+                            <p>Status artikel dapat dicek melalui email yang digunakan saat submit, atau hubungi kami melalui form di atas.</p>
+                        </div>
+                        
+                        <div>
+                            <h4 style="color: #007bff; margin-bottom: 10px;">Apakah jurnal terindeks di pengindeks internasional?</h4>
+                            <p>Ya, jurnal kami terindeks di beberapa pengindeks internasional termasuk Google Scholar, Crossref, dan lainnya.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kontak</h3>
+                    <p>Email: jurnal@pengabmas.com</p>
+                    <p>Phone: (021) 1234-5678</p>
+                    <p>Alamat: Jl. Pendidikan No. 123, Jakarta</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Tautan Cepat</h3>
+                    <ul class="footer-links">
+                        <li><a href="index 1.html">Beranda</a></li>
+                        <li><a href="tentang jurnal 1.html">Tentang</a></li>
+                        <li><a href="arsip 1.html">Arsip</a></li>
+                        <li><a href="kontak 1.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Panduan</h3>
+                    <ul class="footer-links">
+                        <li><a href="panduan penulis 1.html">Panduan Penulis</a></li>
+                        <li><a href="#">Etika Publikasi</a></li>
+                        <li><a href="#">Kebijakan Plagiarisme</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Jurnal Pengabdian Masyarakat. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
